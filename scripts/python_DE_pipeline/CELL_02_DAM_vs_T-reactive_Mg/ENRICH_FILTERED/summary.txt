@@ -1,0 +1,7 @@
+DE file: ./python_DE_pipeline/CELL_02_DAM_vs_T-reactive_Mg/DE.tsv
+Used fallback topN: False
+UP before filter: 279 | after filter: 279 | removed: 0
+DOWN before filter: 2017 | after filter: 2017 | removed: 0
+P_TH=0.05, LFC_TH=0.5, MIN_GENES_FOR_ORA=8, FALLBACK_TOPN=200
+FILTER_DOMINANT_GENES=True
+DROP_REGEX=^(Rpl|Rps|Mrpl|Mrps|mt-|Mt-|Hba-|Hbb-|Igh|Igk|Igl|Xist)$

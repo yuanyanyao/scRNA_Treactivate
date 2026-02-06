@@ -1,0 +1,5 @@
+DE: T-reactive Mg vs Homeostatic Mg
+genes_tested(after filter)=2447
+sig(padj<0.05&|lfc|>0.5)=478
+UP_sig=396 DOWN_sig=82
+dropped_genes_by_regex=553

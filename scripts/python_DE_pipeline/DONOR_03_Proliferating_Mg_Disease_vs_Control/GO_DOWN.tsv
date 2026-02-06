@@ -1,0 +1,16 @@
+Gene_set	Term	Overlap	P-value	Adjusted P-value	Old P-value	Old Adjusted P-value	Odds Ratio	Combined Score	Genes
+GO_Biological_Process_2021	positive regulation of cell motility (GO:2000147)	2/221	0.0011891280716658	0.0148108810387646	0	0	60.20091324200913	405.4251544494841	CCL7;HSPA5
+GO_Biological_Process_2021	positive regulation of natural killer cell chemotaxis (GO:2000503)	1/5	0.0012494733811348	0.0148108810387646	0	0	1249.4375	8352.531058286915	CCL7
+GO_Biological_Process_2021	negative regulation of IRE1-mediated unfolded protein response (GO:1903895)	1/5	0.0012494733811348	0.0148108810387646	0	0	1249.4375	8352.531058286915	HSPA5
+GO_Biological_Process_2021	regulation of natural killer cell chemotaxis (GO:2000501)	1/7	0.0017489165149326	0.0148108810387646	0	0	832.875	5287.722499803602	CCL7
+GO_Biological_Process_2021	posttranslational protein targeting to membrane, translocation (GO:0031204)	1/7	0.0017489165149326	0.0148108810387646	0	0	832.875	5287.722499803602	HSPA5
+GO_Biological_Process_2021	positive regulation of cell migration (GO:0030335)	2/269	0.001754705280902	0.0148108810387646	0	0	49.25842696629213	312.5671005184166	CCL7;HSPA5
+GO_Biological_Process_2021	regulation of PERK-mediated unfolded protein response (GO:1903897)	1/9	0.0022481605524021	0.0148108810387646	0	0	624.59375	3808.549663430724	HSPA5
+GO_Biological_Process_2021	ATF6-mediated unfolded protein response (GO:0036500)	1/9	0.0022481605524021	0.0148108810387646	0	0	624.59375	3808.549663430724	HSPA5
+GO_Biological_Process_2021	regulation of endoplasmic reticulum unfolded protein response (GO:1900101)	1/10	0.0024977078641967	0.0148108810387646	0	0	555.1666666666666	3326.7706415121643	HSPA5
+GO_Biological_Process_2021	negative regulation of tyrosine phosphorylation of STAT protein (GO:0042532)	1/10	0.0024977078641967	0.0148108810387646	0	0	555.1666666666666	3326.7706415121643	SOCS3
+GO_Biological_Process_2021	PERK-mediated unfolded protein response (GO:0036499)	1/11	0.0027472053583369	0.0148108810387646	0	0	499.625	2946.374119506432	HSPA5
+GO_Biological_Process_2021	positive regulation of transcription from RNA polymerase II promoter in response to endoplasmic reticulum stress (GO:1990440)	1/11	0.0027472053583369	0.0148108810387646	0	0	499.625	2946.374119506432	HSPA5
+GO_Biological_Process_2021	negative regulation of receptor signaling pathway via STAT (GO:1904893)	1/11	0.0027472053583369	0.0148108810387646	0	0	499.625	2946.374119506432	SOCS3
+GO_Biological_Process_2021	maintenance of protein localization in endoplasmic reticulum (GO:0035437)	1/12	0.0029966530298936	0.0148108810387646	0	0	454.1818181818182	2638.914119276588	HSPA5
+GO_Biological_Process_2021	posttranslational protein targeting to endoplasmic reticulum membrane (GO:0006620)	1/12	0.0029966530298936	0.0148108810387646	0	0	454.1818181818182	2638.914119276588	HSPA5

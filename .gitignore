@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / caches
+cache/
+
+# Large data (use Git LFS)
+*.h5ad
+*.zip
+*.pdf
+*.png
+*.PDF
+*.PNG
+
+# R
+.Rhistory
+
+# Codex metadata
+Codex/

@@ -1,0 +1,3 @@
+n_genes=3000 n_samples=8
+UP_sig=355 DOWN_sig=358 fallback=False
+design=['sample', 'group2'] contrast=('group2', 'T-reactive Mg', 'Others')

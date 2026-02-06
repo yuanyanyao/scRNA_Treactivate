@@ -1,0 +1,7 @@
+DE file: ./python_DE_pipeline/DONOR_02_Transitioning_Mg_vs_DAM/DE.tsv
+Used fallback topN: False
+UP before filter: 300 | after filter: 299 | removed: 1
+DOWN before filter: 332 | after filter: 332 | removed: 0
+P_TH=0.05, LFC_TH=0.5, MIN_GENES_FOR_ORA=8, FALLBACK_TOPN=200
+FILTER_DOMINANT_GENES=True
+DROP_REGEX=^(Rpl|Rps|Mrpl|Mrps|mt-|Mt-|Hba-|Hbb-|Igh|Igk|Igl|Xist)$

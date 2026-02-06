@@ -1,0 +1,3 @@
+n_genes_tested=2930
+use_raw=True
+UP_sig=422 DOWN_sig=60 fallback=False

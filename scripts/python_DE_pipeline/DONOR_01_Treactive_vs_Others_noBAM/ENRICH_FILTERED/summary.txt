@@ -1,0 +1,7 @@
+DE file: ./python_DE_pipeline/DONOR_01_Treactive_vs_Others_noBAM/DE.tsv
+Used fallback topN: False
+UP before filter: 247 | after filter: 247 | removed: 0
+DOWN before filter: 312 | after filter: 311 | removed: 1
+P_TH=0.05, LFC_TH=0.5, MIN_GENES_FOR_ORA=8, FALLBACK_TOPN=200
+FILTER_DOMINANT_GENES=True
+DROP_REGEX=^(Rpl|Rps|Mrpl|Mrps|mt-|Mt-|Hba-|Hbb-|Igh|Igk|Igl|Xist)$

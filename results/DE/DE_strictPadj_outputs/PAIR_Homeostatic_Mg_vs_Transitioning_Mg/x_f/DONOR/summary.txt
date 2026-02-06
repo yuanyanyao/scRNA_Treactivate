@@ -1,0 +1,3 @@
+n_genes=2930 n_samples=8
+UP_sig=193 DOWN_sig=271 fallback=False
+design=['sample', 'cell_type'] contrast=('cell_type', 'Homeostatic Mg', 'Transitioning Mg')

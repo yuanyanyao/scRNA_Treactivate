@@ -1,0 +1,29 @@
+pb_id	sample	condition	group	n_cells
+gfp1|Transitioning Mg	gfp1	Control	Transitioning Mg	1389
+gfp1|Homeostatic Mg	gfp1	Control	Homeostatic Mg	5229
+gfp1|T-reactive Mg	gfp1	Control	T-reactive Mg	349
+gfp1|Proliferating Mg	gfp1	Control	Proliferating Mg	115
+gfp1|DAM	gfp1	Control	DAM	344
+gfp1|BAMs	gfp1	Control	BAMs	153
+gfp1|CD4+ T Cells	gfp1	Control	CD4+ T Cells	13
+gfp2|Homeostatic Mg	gfp2	Control	Homeostatic Mg	7857
+gfp2|DAM	gfp2	Control	DAM	1037
+gfp2|T-reactive Mg	gfp2	Control	T-reactive Mg	616
+gfp2|Transitioning Mg	gfp2	Control	Transitioning Mg	1089
+gfp2|BAMs	gfp2	Control	BAMs	732
+gfp2|Proliferating Mg	gfp2	Control	Proliferating Mg	120
+gfp2|CD4+ T Cells	gfp2	Control	CD4+ T Cells	31
+syn1|Homeostatic Mg	syn1	Disease	Homeostatic Mg	5187
+syn1|Transitioning Mg	syn1	Disease	Transitioning Mg	2275
+syn1|BAMs	syn1	Disease	BAMs	562
+syn1|CD4+ T Cells	syn1	Disease	CD4+ T Cells	54
+syn1|Proliferating Mg	syn1	Disease	Proliferating Mg	94
+syn1|T-reactive Mg	syn1	Disease	T-reactive Mg	687
+syn1|DAM	syn1	Disease	DAM	753
+syn2|DAM	syn2	Disease	DAM	1088
+syn2|Homeostatic Mg	syn2	Disease	Homeostatic Mg	5318
+syn2|Transitioning Mg	syn2	Disease	Transitioning Mg	2420
+syn2|BAMs	syn2	Disease	BAMs	991
+syn2|T-reactive Mg	syn2	Disease	T-reactive Mg	861
+syn2|CD4+ T Cells	syn2	Disease	CD4+ T Cells	65
+syn2|Proliferating Mg	syn2	Disease	Proliferating Mg	124
